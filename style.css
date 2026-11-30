@@ -1217,6 +1217,7 @@ body > header:not(.site-header) nav > ul a[aria-current="page"] {
 main.wrap > section {
   padding-block: 42px 12px;
 }
+main.wrap > section > h1,
 main.wrap > section > h2 {
   font-size: clamp(2rem, 4vw, 3rem);
 }
@@ -1311,10 +1312,13 @@ body > footer:not(.site-footer) {
 body > footer:not(.site-footer) > .wrap {
   width: min(var(--max), calc(100% - 44px));
 }
-body > footer:not(.site-footer) .wrap > p:first-of-type {
+body > footer:not(.site-footer) .wrap > .footer-socials {
   display: flex;
   justify-content: center;
   gap: 24px;
+}
+.footer-copyright {
+  margin-top: 8px;
 }
 body > footer:not(.site-footer) a {
   color: var(--mint);
