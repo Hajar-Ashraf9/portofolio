@@ -1474,32 +1474,6 @@ main.wrap > section.contact-page {
   overflow-wrap: anywhere;
   font-size: 0.9rem;
 }
-.copy-email-row {
-  display: flex;
-  align-items: center;
-  gap: 11px;
-}
-.copy-email-button {
-  padding: 6px 12px;
-  color: var(--mint);
-  font: inherit;
-  font-size: 0.78rem;
-  font-weight: 700;
-  background: rgba(13, 42, 33, 0.72);
-  border: 1px solid var(--line);
-  border-radius: 99px;
-  cursor: pointer;
-  transition: color 0.2s, border-color 0.2s, background 0.2s;
-}
-.copy-email-button:hover {
-  color: var(--bg);
-  background: var(--mint);
-  border-color: var(--mint);
-}
-.copy-email-status {
-  color: var(--muted);
-  font-size: 0.78rem;
-}
 .contact-social-links {
   display: flex;
   flex-wrap: wrap;

@@ -24,7 +24,6 @@
       href="https://fonts.googleapis.com/css2?family=Fraunces:ital,wght@0,600;1,600&family=Manrope:wght@500;700&display=swap"
     />
     <link rel="stylesheet" href="style.css" />
-    <script src="script.js" defer></script>
   </head>
   <body>
     <!-- شريط التنقل الرئيسي -->
@@ -74,17 +73,6 @@
                 <a class="contact-email-address" href="mailto:hajarashraf905@gmail.com">
                   <strong id="contact-email-address">hajarashraf905@gmail.com</strong>
                 </a>
-                <div class="copy-email-row">
-                  <button
-                    class="copy-email-button"
-                    id="copy-email"
-                    type="button"
-                    aria-describedby="copy-email-status"
-                  >
-                    Copy email
-                  </button>
-                  <span class="copy-email-status" id="copy-email-status" role="status" aria-live="polite"></span>
-                </div>
               </div>
             </div>
             <nav class="contact-social-links" aria-label="Social profiles">
@@ -146,22 +134,5 @@
         <p class="footer-copyright">© 2026 Hajar Ashraf</p>
       </div>
     </footer>
-    <!-- نسخ البريد الإلكتروني إلى الحافظة -->
-    <script>
-      const copyEmailButton = document.querySelector("#copy-email");
-      const contactEmail = document.querySelector("#contact-email-address");
-      const copyEmailStatus = document.querySelector("#copy-email-status");
-
-      copyEmailButton.addEventListener("click", async () => {
-        try {
-          await navigator.clipboard.writeText(contactEmail.textContent.trim());
-          copyEmailStatus.textContent = "Email copied.";
-        } catch (error) {
-          copyEmailStatus.textContent =
-            "Could not copy automatically. Please copy the email manually.";
-          console.error("Could not copy the contact email.", error);
-        }
-      });
-    </script>
   </body>
 </html>
